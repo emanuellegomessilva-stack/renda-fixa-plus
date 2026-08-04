@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Site institucional para investidores interessados em renda fixa, com produtos, comparativos e simulador."
+    />
+    <title>Renda Fixa+ | Investimentos com previsibilidade</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar">
+        <a class="brand" href="#">Renda Fixa+</a>
+        <div class="nav-links">
+          <a href="#produtos">Produtos</a>
+          <a href="#simulador">Simulador</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Planeje o futuro com segurança</p>
+          <h1>Invista em renda fixa e veja seu dinheiro crescer com previsibilidade.</h1>
+          <p class="hero-text">
+            Compare CDBs, Tesouro Direto, LCIs e LCAs em um só lugar e simule cenários antes de investir.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#simulador">Simular investimento</a>
+            <a class="btn btn-secondary" href="#produtos">Ver produtos</a>
+          </div>
+          <ul class="highlights">
+            <li>Rentabilidade previsível</li>
+            <li>Mais proteção para sua reserva</li>
+            <li>Estratégias para diferentes objetivos</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <h2>Por que escolher renda fixa?</h2>
+          <div class="mini-stat">
+            <span>Proteção</span>
+            <strong>Mais previsibilidade</strong>
+          </div>
+          <div class="mini-stat">
+            <span>Objetivo</span>
+            <strong>Ideal para reserva e metas</strong>
+          </div>
+          <div class="mini-stat">
+            <span>Flexibilidade</span>
+            <strong>Vários prazos e perfis</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="produtos" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Produtos</p>
+          <h2>Conheça as principais opções de renda fixa</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="card">
+            <h3>CDB</h3>
+            <p>Oferece rentabilidade maior que a poupança em muitos cenários e é uma ótima opção para quem busca previsibilidade.</p>
+            <ul>
+              <li>Boa liquidez em alguns bancos</li>
+              <li>Ideal para prazos médios</li>
+              <li>Rentabilidade definida no momento da aplicação</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Tesouro Direto</h3>
+            <p>Investimento em títulos públicos com boa segurança e diferentes prazos, desde curtíssimo até longo prazo.</p>
+            <ul>
+              <li>Segurança institucional</li>
+              <li>Opções para diversos objetivos</li>
+              <li>Excelente para acompanhar metas</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>LCI / LCA</h3>
+            <p>Produtos isentos de IR para pessoa física e muito usados em estratégias de longo prazo e reserva.</p>
+            <ul>
+              <li>Isenção de IR</li>
+              <li>Boa previsibilidade</li>
+              <li>Ótimo para investidores conservadores</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="simulador" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Simulador</p>
+          <h2>Calcule o potencial do seu investimento</h2>
+        </div>
+
+        <div class="simulator-grid">
+          <form id="simulator-form" class="simulator-card">
+            <label>
+              Valor inicial (R$)
+              <input id="initialValue" type="number" min="100" step="100" value="5000" />
+            </label>
+            <label>
+              Contribuição mensal (R$)
+              <input id="monthlyContribution" type="number" min="0" step="50" value="500" />
+            </label>
+            <label>
+              Rentabilidade anual (%)
+              <input id="annualRate" type="number" min="0" step="0.1" value="12.5" />
+            </label>
+            <label>
+              Prazo (meses)
+              <input id="termMonths" type="number" min="1" step="1" value="24" />
+            </label>
+            <button class="btn btn-primary" type="submit">Calcular</button>
+          </form>
+
+          <div class="result-card">
+            <h3>Resultado estimado</h3>
+            <p id="resultText">Preencha os dados para ver o potencial do seu investimento.</p>
+            <div class="result-metrics">
+              <div>
+                <span>Montante final</span>
+                <strong id="finalValue">R$ 0,00</strong>
+              </div>
+              <div>
+                <span>Rendimento total</span>
+                <strong id="totalGain">R$ 0,00</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="section-title">
+          <p class="eyebrow">FAQ</p>
+          <h2>Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Quanto posso começar a investir?</summary>
+            <p>Você pode começar com valores relativamente pequenos, e a escolha ideal depende do seu objetivo e do horizonte de aplicação.</p>
+          </details>
+          <details>
+            <summary>Renda fixa é segura?</summary>
+            <p>Ela costuma ter maior previsibilidade do que outros tipos de investimento, mas é importante verificar o emissor e o prazo do produto.</p>
+          </details>
+          <details>
+            <summary>Vale a pena usar um simulador?</summary>
+            <p>Sim. O simulador ajuda a visualizar como aportes mensais e o tempo influenciam o resultado final.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <h2>Pronto para começar?</h2>
+        <p>Use nosso simulador e descubra como sua reserva pode crescer com segurança.</p>
+        <a class="btn btn-primary" href="#simulador">Simular agora</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Renda Fixa+. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
